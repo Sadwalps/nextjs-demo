@@ -12,7 +12,7 @@ export default function Contact() {
       <div className="min-h-170 bg-violet-800">
         <h1 className="lg:text-5xl text-4xl font-bold text-amber-100 text-center bg-violet-800 lg:pt-14 pt-10 lg:pb-1 pb-4">Get In Touch</h1>
 
-        <div className="flex justify-center items-center mt-11 ">
+        <div className="flex justify-center items-center lg:mt-11 md:mt-8 mt-5 ">
           <div className=" border-4 rounded-xl border-amber-50 p-5 shadow-amber-50 flex justify-center items-center flex-col lg:w-150 md:w-130 w-90  lg:h-105 md:h-95 h-90 ">
             <input type="text" className="lg:w-100 md:w-100 w-80 px-2 py-1.5 border-5 border-violet-500 bg-amber-50 text-violet-700 font-bold rounded-xl" placeholder="Your Name" />
             <input type="text" className="lg:w-100 md:w-100 w-80 px-2 py-1.5 border-5 border-violet-500 bg-amber-50 text-violet-700 font-bold rounded-xl lg:mt-7 md:mt-5 mt-3" placeholder="Your Email" />
@@ -23,6 +23,8 @@ export default function Contact() {
           </div>
 
         </div>
+
+        
       </div>
 
     </>
