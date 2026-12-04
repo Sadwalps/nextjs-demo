@@ -6,7 +6,7 @@ export default function Home() {
   return (
     <>
       <div>
-   <Navbar/>
+        <Navbar />
 
         {/* Hero section */}
         <div className="bg-violet-800 h-167 flex justify-center items-center">

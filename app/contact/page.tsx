@@ -1,15 +1,12 @@
 import Navbar from "@/components/Navbar";
 
-
-
 export default function Contact() {
   return (
     <>
       {/* navbar */}
       <Navbar />
 
-
-      <div className="min-h-170 bg-violet-800">
+      <div className="min-h-165 bg-violet-800">
         <h1 className="lg:text-5xl text-4xl font-bold text-amber-100 text-center bg-violet-800 lg:pt-14 pt-10 lg:pb-1 pb-4">Get In Touch</h1>
 
         <div className="flex justify-center items-center lg:mt-11 md:mt-8 mt-5 ">
@@ -24,9 +21,7 @@ export default function Contact() {
 
         </div>
 
-        
       </div>
-
     </>
   )
 }

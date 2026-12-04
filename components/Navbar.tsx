@@ -11,6 +11,7 @@ export default function Navbar() {
       setShow(false)
     }
   }
+
   return (
     <>
       {/* navbar */}
@@ -25,7 +26,7 @@ export default function Navbar() {
         </div>
         <button onClick={handleShow} className="text-amber-50 bg-violet-800 px-4 hover:text-violet-800 hover:bg-amber-50 text-2xl  items-center hover:cursor-pointer lg:hidden md:hidden sm:flex flex pb-2">⌂</button>
       </div>
-      {show && <div className='bg-amber-50'>
+      {show && <div className='bg-amber-50 lg:hidden md:hidden sm:block block'>
         <Link href={'/'}> <button className="bg-violet-600 text-white p-2  font-bold hover:bg-pink-700 w-full">Home</button></Link>
         <Link href={'/about'}> <button className="bg-violet-600 text-white p-2  font-bold hover:bg-pink-700 w-full">About</button></Link>
         <Link href={'/skills'}> <button className="bg-violet-600 text-white p-2  font-bold hover:bg-pink-700 w-full">Skills</button></Link>

@@ -4,11 +4,11 @@ export default function Skills() {
   return (
     <>
       {/* navbar */}
-      <Navbar/>
-      
+      <Navbar />
+
       <h1 className="lg:text-5xl text-4xl font-bold text-amber-100 text-center bg-violet-800 lg:pt-18 pt-14 lg:pb-1 pb-4">My technical skills</h1>
 
-      <div className="min-h-134 bg-violet-800 grid lg:grid-cols-3 md:grid-cols-3 grid-cols-1">
+      <div className="lg:min-h-134 md:min-h-137 min-h-134 bg-violet-800 grid lg:grid-cols-3 md:grid-cols-3 grid-cols-1 lg:pb-1 md:pb-2 pb-7">
 
         {/* frontend skills main div */}
         <div className="flex justify-center items-center">
