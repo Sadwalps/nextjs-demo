@@ -46,8 +46,8 @@ export default function Contact() {
             <input value={contactDetails.email} onChange={(e) => setContactDetails({ ...contactDetails, email: e.target.value })} type="text" className="lg:w-100 md:w-100 w-80 px-2 py-1.5 border-5 border-violet-500 bg-amber-50 text-violet-700 font-bold rounded-xl lg:mt-7 md:mt-5 mt-3" placeholder="Your Email" />
             <textarea value={contactDetails.message} onChange={(e) => setContactDetails({ ...contactDetails, message: e.target.value })} name="" id="" className="lg:w-100 md:w-100 w-80 px-2 py-1.5 border-5 border-violet-500 bg-amber-50 text-violet-700 font-bold rounded-xl lg:mt-7 md:mt-5 mt-3" placeholder="Message"></textarea>
 
-            <button onClick={handleSent} className="bg-amber-50 text-violet-800 font-bold text-xl lg:w-100 md:w-100 w-80 px-2 py-1.5 rounded lg:mt-7 md:mt-5 mt-3 hover:text-amber-50 hover:bg-violet-600 cursor-pointer " >Sent</button>
-            <button onClick={handleCancel} className="bg-amber-50 text-violet-800 font-bold text-xl px-7 py-1.5 rounded lg:mt-7 md:mt-5 mt-3 hover:text-amber-50 hover:bg-violet-600 cursor-pointer " >Cancel</button>
+            <button onClick={handleSent} className="bg-amber-50 text-violet-800 font-bold text-xl lg:w-98 md:w-98 w-78 px-2 py-1.5 rounded lg:mt-7 md:mt-5 mt-3 hover:text-amber-50 hover:bg-violet-600 cursor-pointer " >Sent</button>
+            <button onClick={handleCancel} className="bg-amber-50 text-violet-800 font-bold text-xl lg:w-98 md:w-98 w-78 px-2 py-1.5 rounded lg:mt-5 md:mt-5 mt-3 hover:text-amber-50 hover:bg-violet-600 cursor-pointer " >Cancel</button>
           </div>
         </div>
 
