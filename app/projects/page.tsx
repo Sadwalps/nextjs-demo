@@ -1,5 +1,7 @@
 import Navbar from "@/components/Navbar";
-
+import library from "@/public/library.png"
+import imageGallery from "@/public/img-gallery.png"
+import recipeSharing from "@/public/recipe-sharing.png"
 export default function skills() {
     return (
         <>
@@ -12,7 +14,7 @@ export default function skills() {
                 <div className="grid lg:grid-cols-2 md:grid-cols-2 grid-cols-1 py-2 mt-8">
                     <div className="flex justify-center lg:px-0 md:px-0 px-1.5">
                         <div className=" border-2 border-amber-50 lg:w-150 md:w-100 w-150 text-center text-amber-50 shadow shadow-amber-50">
-                            <img src="https://i.pinimg.com/736x/d7/af/50/d7af50115b10595c2c10c56b9567cdd0.jpg" alt="" className="w-150" />
+                            <img src = {library.src} alt="" className="w-150" />
                             <h2 className="font-bold text-3xl">project name</h2>
                             <h4 className="lg:text-xl px-2 py-1.5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda dicta quos ipsa dignissimos quisquam pariatur! Voluptas, totam eius. Veniam, molestias!</h4>
                             <div className="flex justify-between ">
@@ -25,7 +27,7 @@ export default function skills() {
 
                     <div className="flex justify-center lg:mt-0 md:mt-0 mt-5 lg:px-0 md:px-0 px-1.5">
                         <div className=" border-2 border-amber-50  lg:w-150 md:w-100 w-150  text-center text-amber-50 shadow shadow-amber-50">
-                            <img src="https://i.pinimg.com/736x/d7/af/50/d7af50115b10595c2c10c56b9567cdd0.jpg" alt="" className="w-150" />
+                            <img src={imageGallery.src} alt="" className="w-150" />
                             <h2 className="font-bold text-3xl">project name</h2>
                             <h4 className="lg:text-xl px-2 py-1.5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda dicta quos ipsa dignissimos quisquam pariatur! Voluptas, totam eius. Veniam, molestias!</h4>
                             <div className="flex justify-between ">

@@ -16,10 +16,11 @@ export default function Skills() {
             <li className="pt-4">HTML5</li>
             <li>CSS3</li>
             <li>JavaScript</li>
+            <li>TypeScript</li>
             <li>React.js</li>
             <li>Next.js</li>
             <li>Bootstrap</li>
-            <li>TailWind CSS</li>
+            <li>TailWind CSS</li>  
           </ul></div>
         </div>
 
@@ -30,6 +31,7 @@ export default function Skills() {
             <li>Express.js</li>
             <li>MongoDB</li>
             <li>Mongoose</li>
+            <li>REST APIs</li>
           </ul></div></div>
 
         {/* tools and others main div */}
@@ -40,6 +42,7 @@ export default function Skills() {
             <li>VsCode</li>
             <li>FontAwesome</li>
             <li>Cloudinary</li>
+            <li>Vercel/Render</li>
           </ul></div></div>
 
       </div>
