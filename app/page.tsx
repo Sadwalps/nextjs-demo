@@ -14,7 +14,7 @@ export default function Home() {
             <h3 className="text-4xl pt-2">Hi I'm a full stack developer</h3>
             <h4 className="text-2xl mt-2" >I build responsive, fast, and user-friendly web applications using modern technologies like React and the MERN stack</h4>
             <div className="flex justify-around pt-5">
-              <button className="py-3 px-2 bg-amber-50 text-violet-800 text-xl font-bold hover:text-amber-50 hover:bg-violet-600 hover:shadow-amber-50">Expolre portfolio</button>
+              <Link href={'/about'}><button className="py-3 px-2 bg-amber-50 text-violet-800 text-xl font-bold hover:text-amber-50 hover:bg-violet-600 hover:shadow-amber-50">Expolre portfolio</button></Link>
               <Link href={'/contact'}> <button className="py-3 px-7 bg-amber-50 text-violet-800 text-xl font-bold hover:text-amber-50 hover:bg-violet-600 hover:shadow-amber-50">Contact</button></Link>
             </div>
           </div>
