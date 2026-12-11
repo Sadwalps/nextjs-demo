@@ -33,7 +33,7 @@ export default function skills() {
                         <div className=" border-2 border-amber-50  lg:w-150 md:w-100 w-150  text-center text-amber-50 shadow shadow-amber-50">
                             <img src={imageGallery.src} alt="" className="w-150" />
                             <h2 className="font-bold text-3xl">project name</h2>
-                            <h4 className="lg:text-xl px-2 py-1.5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda dicta quos ipsa dignissimos quisquam pariatur! Voluptas, totam eius. Veniam, molestias!</h4>
+                            <h4 className="lg:text-xl px-2 py-1.5">Dynamic and responsive image gallery web application built with React.js and JSON Server REST API for smooth media browsing across devices.</h4>
                             <div className="flex justify-between ">
                                 <button className="bg-amber-50 text-violet-800 hover:bg-violet-800 hover:text-amber-50 font-bold px-2 py-1 w-1/2">Live Link</button><button></button>
                                 <button className="bg-amber-50 text-violet-800 hover:bg-violet-800 hover:text-amber-50 font-bold px-2 py-1 w-1/2">GitHub Link</button><button></button>
@@ -49,7 +49,7 @@ export default function skills() {
                         <div className=" border-2 border-amber-50 lg:w-150 md:w-100 w-150 text-center text-amber-50 shadow shadow-amber-50">
                             <img src={restaurant.src} alt="" className="w-150" />
                             <h2 className="font-bold text-3xl">project name</h2>
-                            <h4 className="lg:text-xl px-2 py-1.5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda dicta quos ipsa dignissimos quisquam pariatur! Voluptas, totam eius. Veniam, molestias!</h4>
+                            <h4 className="lg:text-xl px-2 py-1.5">Responsive restaurant website built using HTML and CSS with media queries, including home, about, menu, food showcase, and table reservation sections.</h4>
                             <div className="flex justify-between ">
                                 <button className="bg-amber-50 text-violet-800 hover:bg-violet-800 hover:text-amber-50 font-bold px-2 py-1 w-1/2">Live Link</button><button></button>
                                 <button className="bg-amber-50 text-violet-800 hover:bg-violet-800 hover:text-amber-50 font-bold px-2 py-1 w-1/2">GitHub Link</button><button></button>
@@ -78,7 +78,7 @@ export default function skills() {
                         <div className=" border-2 border-amber-50 lg:w-150 md:w-100 w-150 text-center text-amber-50 shadow shadow-amber-50">
                             <img src={bmiCalc.src} alt="" className="w-150" />
                             <h2 className="font-bold text-3xl">project name</h2>
-                            <h4 className="lg:text-xl px-2 py-1.5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda dicta quos ipsa dignissimos quisquam pariatur! Voluptas, totam eius. Veniam, molestias!</h4>
+                            <h4 className="lg:text-xl px-2 py-1.5">Single-page BMI calculator web app designed for quick body mass index calculation with a clean, user-friendly interface across devices.</h4>
                             <div className="flex justify-between ">
                                 <button className="bg-amber-50 text-violet-800 hover:bg-violet-800 hover:text-amber-50 font-bold px-2 py-1 w-1/2">Live Link</button><button></button>
                                 <button className="bg-amber-50 text-violet-800 hover:bg-violet-800 hover:text-amber-50 font-bold px-2 py-1 w-1/2">GitHub Link</button><button></button>
@@ -91,7 +91,7 @@ export default function skills() {
                         <div className=" border-2 border-amber-50  lg:w-150 md:w-100 w-150  text-center text-amber-50 shadow shadow-amber-50">
                             <img src={recipeSharing.src} alt="" className="w-150" />
                             <h2 className="font-bold text-3xl">project name</h2>
-                            <h4 className="lg:text-xl px-2 py-1.5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda dicta quos ipsa dignissimos quisquam pariatur! Voluptas, totam eius. Veniam, molestias!</h4>
+                            <h4 className="lg:text-xl px-2 py-1.5">A feature-rich MERN stack web application built to connect food enthusiasts, streamline recipe management, and handle secure cloud-based media storage.</h4>
                             <div className="flex justify-between ">
                                 <button className="bg-amber-50 text-violet-800 hover:bg-violet-800 hover:text-amber-50 font-bold px-2 py-1 w-1/2">Live Link</button><button></button>
                                 <button className="bg-amber-50 text-violet-800 hover:bg-violet-800 hover:text-amber-50 font-bold px-2 py-1 w-1/2">GitHub Link</button><button></button>
